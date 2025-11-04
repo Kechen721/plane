@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f463f8f7-8c7c-4e81-a1fa-53f0631ae5b4" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/plane.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/datacheck.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/datadeal.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_processing/data_preprocess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_processing/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_processing/generate_label_file.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_processing/similarity_grouping.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/evaluation/ablation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/evaluation/baseline_comparison.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/evaluation/metrics.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/interface/infer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/interface/visualize.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/igcan.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/submodules/cross_attention.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/submodules/group_perception.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/submodules/individual_perception.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/submodules/similarity_embedding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_val/anomaly_detection_loss.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_val/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_val/group_similarity_loss.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_val/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_val/trajectory_pred_loss.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train_val/val.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/device_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/logger.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/path_utils.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Kechen721"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Kechen721/plane1.git",
+    "accountId": "6ae80785-8e07-432f-b1dd-5771aad7b928"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="34gz6oP5yOXtST6onCRMgCSw7xz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.ablation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_loader.executor&quot;: &quot;Run&quot;,
+    &quot;Python.datacheck.executor&quot;: &quot;Run&quot;,
+    &quot;Python.dataset.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.similarity_grouping.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Projects\plane\data\raw" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b3ae9b5d7125-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.439" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="f463f8f7-8c7c-4e81-a1fa-53f0631ae5b4" name="更改" comment="" />
+      <created>1761649829655</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761649829655</updated>
+    </task>
+    <servers />
+  </component>
+</project>
